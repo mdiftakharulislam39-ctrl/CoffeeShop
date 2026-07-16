@@ -1,0 +1,3 @@
+- [x] Add search input HTML to index.php in the menu section
+- [x] Add JavaScript filtering logic to script.js
+- [x] Test the search functionality by running the site
